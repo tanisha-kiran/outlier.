@@ -2,108 +2,9 @@
   "source": "Brabble.ai",
   "sourceUrl": "https://brabble.ai/hackathons",
   "feedUrl": "https://brabble.ai/rss/hackathons.xml",
-  "fetchedAt": "2026-11-29T20:29:09.965Z",
-  "feedBuiltAt": "Sun, 29 Nov 2026 20:29:09 GMT",
+  "fetchedAt": "2026-11-30T08:16:55.337Z",
+  "feedBuiltAt": "Mon, 30 Nov 2026 08:16:55 GMT",
   "events": [
-    {
-      "id": "brabble:devpost-31032",
-      "title": "HackSheffield11",
-      "url": "https://brabble.ai/s/devpost-31032",
-      "description": "Sheffield CompSoc · via Devpost - Registration closes Sun, 29 Nov 2026 23:59:00 GMT - In person: Sheffield, South Yorkshire",
-      "deadline": "Sun, 29 Nov 2026 23:59:00 GMT",
-      "location": "Sheffield, South Yorkshire",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:devpost-31602",
-      "title": "Hackathon 2026",
-      "url": "https://brabble.ai/s/devpost-31602",
-      "description": "Deutsche Telekom IT Solutions Slovakia · via Devpost - Registration closes Sun, 29 Nov 2026 23:59:00 GMT - Prize: €10,000 - In person: Technical University of Košice - Library",
-      "deadline": "Sun, 29 Nov 2026 23:59:00 GMT",
-      "location": "Technical University of Košice - Library",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:devpost-31744",
-      "title": "LooHacks",
-      "url": "https://brabble.ai/s/devpost-31744",
-      "description": "AWS Student Builder Group - WLU · via Devpost - Registration closes Sun, 29 Nov 2026 23:59:00 GMT - In person: Spur Innovation Center - SPUR Campus",
-      "deadline": "Sun, 29 Nov 2026 23:59:00 GMT",
-      "location": "Spur Innovation Center - SPUR Campus",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:devpost-31789",
-      "title": "STEM2Connect AI Hackathon",
-      "url": "https://brabble.ai/s/devpost-31789",
-      "description": "STEM2Connect · via Devpost - Registration closes Sun, 29 Nov 2026 23:59:00 GMT - Online",
-      "deadline": "Sun, 29 Nov 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-31958",
-      "title": "K-Dub Hacks",
-      "url": "https://brabble.ai/s/devpost-31958",
-      "description": "AWS Student Builders Group - Laurier · via Devpost - Registration closes Sun, 29 Nov 2026 23:59:00 GMT - Prize: $CAD 448,000 - In person: Spur Innovation Center",
-      "deadline": "Sun, 29 Nov 2026 23:59:00 GMT",
-      "location": "Spur Innovation Center",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:devpost-32133",
-      "title": "Creators AI Winter Challenge",
-      "url": "https://brabble.ai/s/devpost-32133",
-      "description": "Creators AI · via Devpost - Registration closes Sun, 29 Nov 2026 23:59:00 GMT - Online",
-      "deadline": "Sun, 29 Nov 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-32160",
-      "title": "HackEPS2026",
-      "url": "https://brabble.ai/s/devpost-32160",
-      "description": "LleidaHack · via Devpost - Registration closes Sun, 29 Nov 2026 23:59:00 GMT - In person: Universitat de Lleida",
-      "deadline": "Sun, 29 Nov 2026 23:59:00 GMT",
-      "location": "Universitat de Lleida",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:devpost-32249",
-      "title": "Buildsgiving - Lovable Build Event",
-      "url": "https://brabble.ai/s/devpost-32249",
-      "description": "Women in Computer Science @ De Anza · via Devpost - Registration closes Sun, 29 Nov 2026 23:59:00 GMT - In person: Cupertino Library [Room 201]",
-      "deadline": "Sun, 29 Nov 2026 23:59:00 GMT",
-      "location": "Cupertino Library [Room 201]",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:devpost-32252",
-      "title": "Mosque & Madrassah Hackathon 2026",
-      "url": "https://brabble.ai/s/devpost-32252",
-      "description": "Faith Associates · via Devpost - Registration closes Sun, 29 Nov 2026 23:59:00 GMT - In person: Thistle London Heathrow Terminal 5",
-      "deadline": "Sun, 29 Nov 2026 23:59:00 GMT",
-      "location": "Thistle London Heathrow Terminal 5",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1801378",
-      "title": "Hackignite 1.0 – 24 Hours National Level Hackathon",
-      "url": "https://brabble.ai/s/unstop-1801378",
-      "description": "Jain College of Engineering & Technology, Hubballi · via Unstop - Registration closes Mon, 30 Nov 2026 01:00:00 GMT - In person: Hubballi",
-      "deadline": "Mon, 30 Nov 2026 01:00:00 GMT",
-      "location": "Hubballi",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1762519",
-      "title": "Anna AI OS Founding Builder Challenge 2026",
-      "url": "https://brabble.ai/s/unstop-1762519",
-      "description": "Talentsec Technology (Hong Kong) Limited · via Unstop - Registration closes Mon, 30 Nov 2026 04:59:00 GMT - Prize: ₹80K - Online",
-      "deadline": "Mon, 30 Nov 2026 04:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
     {
       "id": "brabble:devfolio-92cc2d2e2fb34353962958ed0258c2ab",
       "title": "ABHYUDAYA 2026",
@@ -129,6 +30,33 @@
       "description": "GM University Davanagere · via Unstop - Registration closes Mon, 30 Nov 2026 12:59:34 GMT - In person: Davanagere",
       "deadline": "Mon, 30 Nov 2026 12:59:34 GMT",
       "location": "Davanagere",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1801378",
+      "title": "Hackignite 1.0 – 24 Hours National Level Hackathon",
+      "url": "https://brabble.ai/s/unstop-1801378",
+      "description": "Jain College of Engineering & Technology, Hubballi · via Unstop - Registration closes Mon, 30 Nov 2026 13:00:00 GMT - In person: Hubballi",
+      "deadline": "Mon, 30 Nov 2026 13:00:00 GMT",
+      "location": "Hubballi",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1817736",
+      "title": "Code Fort 2027",
+      "url": "https://brabble.ai/s/unstop-1817736",
+      "description": "Chandigarh University (CU), Ajitgarh, Punjab · via Unstop - Registration closes Mon, 30 Nov 2026 17:31:00 GMT - Prize: ₹1.8L - In person: Mohali",
+      "deadline": "Mon, 30 Nov 2026 17:31:00 GMT",
+      "location": "Mohali",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:devfolio-cdf2af90c090403a9db2f0162a99b687",
+      "title": "Founders' House Kolkata",
+      "url": "https://brabble.ai/s/devfolio-cdf2af90c090403a9db2f0162a99b687",
+      "description": "See listing · via Devfolio - Registration closes Mon, 30 Nov 2026 18:29:00 GMT - In person: See listing",
+      "deadline": "Mon, 30 Nov 2026 18:29:00 GMT",
+      "location": "See listing",
       "mode": "in_person"
     },
     {
@@ -189,6 +117,15 @@
       "id": "brabble:internshala-13836",
       "title": "KU Hackathon 2027",
       "url": "https://brabble.ai/s/internshala-13836",
+      "description": "Listed on Internshala · via Internshala - Registration closes Mon, 30 Nov 2026 18:29:00 GMT - Online",
+      "deadline": "Mon, 30 Nov 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:internshala-13840",
+      "title": "Campus to Cloud Hackathon",
+      "url": "https://brabble.ai/s/internshala-13840",
       "description": "Listed on Internshala · via Internshala - Registration closes Mon, 30 Nov 2026 18:29:00 GMT - Online",
       "deadline": "Mon, 30 Nov 2026 18:29:00 GMT",
       "location": "Online",
@@ -312,6 +249,15 @@
       "mode": "online"
     },
     {
+      "id": "brabble:unstop-1786652",
+      "title": "VYTRON'26 Hackathon",
+      "url": "https://brabble.ai/s/unstop-1786652",
+      "description": "Droidecks · via Unstop - Registration closes Mon, 30 Nov 2026 18:30:00 GMT - Prize: ₹1L - Online",
+      "deadline": "Mon, 30 Nov 2026 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
       "id": "brabble:unstop-1793796",
       "title": "VYOM - National Level Hackathon Cum Project Competition",
       "url": "https://brabble.ai/s/unstop-1793796",
@@ -388,6 +334,15 @@
       "title": "#BuildHybridAI 2026",
       "url": "https://brabble.ai/s/devpost-31808",
       "description": "Google · via Devpost - Registration closes Mon, 30 Nov 2026 23:59:00 GMT - Prize: $30,000 - Online",
+      "deadline": "Mon, 30 Nov 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-32133",
+      "title": "Creators AI Winter Challenge",
+      "url": "https://brabble.ai/s/devpost-32133",
+      "description": "Creators AI · via Devpost - Registration closes Mon, 30 Nov 2026 23:59:00 GMT - Online",
       "deadline": "Mon, 30 Nov 2026 23:59:00 GMT",
       "location": "Online",
       "mode": "online"
@@ -717,6 +672,15 @@
       "mode": "online"
     },
     {
+      "id": "brabble:unstop-1829467",
+      "title": "Infriqa Design. Build. Operate. Challenge",
+      "url": "https://brabble.ai/s/unstop-1829467",
+      "description": "Infriqa · via Unstop - Registration closes Fri, 04 Dec 2026 18:30:00 GMT - Prize: ₹5K - Online",
+      "deadline": "Fri, 04 Dec 2026 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
       "id": "brabble:unstop-1735451",
       "title": "Craft N Code (Chattisgarh)",
       "url": "https://brabble.ai/s/unstop-1735451",
@@ -903,6 +867,42 @@
       "description": "Hack Club Monterrey and High Coders MTY · via Devpost - Registration closes Sun, 06 Dec 2026 23:59:00 GMT - In person: Museo Del Acero Horno 3",
       "deadline": "Sun, 06 Dec 2026 23:59:00 GMT",
       "location": "Museo Del Acero Horno 3",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:devpost-31177",
+      "title": "NeuroHack Fall 2026 - Rewiring Pathways: Innovative Neuroscience",
+      "url": "https://brabble.ai/s/devpost-31177",
+      "description": "NeuroTech@UIUC · via Devpost - Registration closes Sun, 06 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Sun, 06 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-31655",
+      "title": "HackSussex GameJam 2026",
+      "url": "https://brabble.ai/s/devpost-31655",
+      "description": "HackSussex · via Devpost - Registration closes Sun, 06 Dec 2026 23:59:00 GMT - In person: Brighton",
+      "deadline": "Sun, 06 Dec 2026 23:59:00 GMT",
+      "location": "Brighton",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:devpost-32019",
+      "title": "Hack AI x Stan",
+      "url": "https://brabble.ai/s/devpost-32019",
+      "description": "Stan · via Devpost - Registration closes Sun, 06 Dec 2026 23:59:00 GMT - Prize: $CAD 23,000 - In person: Stan HQ - Toronto",
+      "deadline": "Sun, 06 Dec 2026 23:59:00 GMT",
+      "location": "Stan HQ - Toronto",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:devpost-32042",
+      "title": "The Dawn of Superintelligence | Kaya AI Grand Challenge",
+      "url": "https://brabble.ai/s/devpost-32042",
+      "description": "Kaya AI · via Devpost - Registration closes Sun, 06 Dec 2026 23:59:00 GMT - Prize: $3,000 - In person: Mumbai",
+      "deadline": "Sun, 06 Dec 2026 23:59:00 GMT",
+      "location": "Mumbai",
       "mode": "in_person"
     }
   ]
