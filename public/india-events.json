@@ -2,117 +2,9 @@
   "source": "Brabble.ai",
   "sourceUrl": "https://brabble.ai/hackathons",
   "feedUrl": "https://brabble.ai/rss/hackathons.xml",
-  "fetchedAt": "2026-12-01T01:59:13.460Z",
-  "feedBuiltAt": "Tue, 01 Dec 2026 01:59:13 GMT",
+  "fetchedAt": "2026-12-02T02:21:40.783Z",
+  "feedBuiltAt": "Wed, 02 Dec 2026 02:21:40 GMT",
   "events": [
-    {
-      "id": "brabble:unstop-1790680",
-      "title": "National Online Hackathon 2026",
-      "url": "https://brabble.ai/s/unstop-1790680",
-      "description": "EDXcellence LLP · via Unstop - Registration closes Tue, 01 Dec 2026 03:02:22 GMT - Online",
-      "deadline": "Tue, 01 Dec 2026 03:02:22 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1836060",
-      "title": "Java Coding Assessment 01-12-2026",
-      "url": "https://brabble.ai/s/unstop-1836060",
-      "description": "Aditya University · via Unstop - Registration closes Tue, 01 Dec 2026 10:30:00 GMT - Online",
-      "deadline": "Tue, 01 Dec 2026 10:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1817736",
-      "title": "Code Fort 2027",
-      "url": "https://brabble.ai/s/unstop-1817736",
-      "description": "Chandigarh University (CU), Ajitgarh, Punjab · via Unstop - Registration closes Tue, 01 Dec 2026 18:23:00 GMT - Prize: ₹1.8L - In person: Mohali",
-      "deadline": "Tue, 01 Dec 2026 18:23:00 GMT",
-      "location": "Mohali",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:internshala-11863",
-      "title": "Lablab x AMD AI Academy Challenge",
-      "url": "https://brabble.ai/s/internshala-11863",
-      "description": "Listed on Internshala · via Internshala - Registration closes Tue, 01 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Tue, 01 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:internshala-13309",
-      "title": "Kiroween 2026 : Kiro Hackathon",
-      "url": "https://brabble.ai/s/internshala-13309",
-      "description": "Listed on Internshala · via Internshala - Registration closes Tue, 01 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Tue, 01 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:internshala-14265",
-      "title": "JioCoder Hackathon 2026",
-      "url": "https://brabble.ai/s/internshala-14265",
-      "description": "Listed on Internshala · via Internshala - Registration closes Tue, 01 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Tue, 01 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1760462",
-      "title": "Trivora",
-      "url": "https://brabble.ai/s/unstop-1760462",
-      "description": "Hackhere · via Unstop - Registration closes Tue, 01 Dec 2026 18:30:00 GMT - Prize: ₹50K - In person: Coimbatore",
-      "deadline": "Tue, 01 Dec 2026 18:30:00 GMT",
-      "location": "Coimbatore",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1786652",
-      "title": "VYTRON'26 Hackathon",
-      "url": "https://brabble.ai/s/unstop-1786652",
-      "description": "Droidecks · via Unstop - Registration closes Tue, 01 Dec 2026 18:30:00 GMT - Prize: ₹1L - Online",
-      "deadline": "Tue, 01 Dec 2026 18:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-31794",
-      "title": "Code for Change",
-      "url": "https://brabble.ai/s/devpost-31794",
-      "description": "HackathonForEveryone · via Devpost - Registration closes Tue, 01 Dec 2026 23:59:00 GMT - Prize: $200 - Online",
-      "deadline": "Tue, 01 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-32078",
-      "title": "Westside Build Challenge",
-      "url": "https://brabble.ai/s/devpost-32078",
-      "description": "Westside Coding Club · via Devpost - Registration closes Tue, 01 Dec 2026 23:59:00 GMT - In person: Online — no in-person attendance",
-      "deadline": "Tue, 01 Dec 2026 23:59:00 GMT",
-      "location": "Online — no in-person attendance",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:devpost-32208",
-      "title": "Agents that act. Systems that answer.",
-      "url": "https://brabble.ai/s/devpost-32208",
-      "description": "studentchakra · via Devpost - Registration closes Tue, 01 Dec 2026 23:59:00 GMT - Online",
-      "deadline": "Tue, 01 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-32236",
-      "title": "thanksgiving thank you hackathon",
-      "url": "https://brabble.ai/s/devpost-32236",
-      "description": "shrimat koti · via Devpost - Registration closes Tue, 01 Dec 2026 23:59:00 GMT - Online",
-      "deadline": "Tue, 01 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
     {
       "id": "brabble:unstop-1791313",
       "title": "CodeAstra India 2026 – National Hackathon",
@@ -902,6 +794,114 @@
       "url": "https://brabble.ai/s/unstop-1805107",
       "description": "Hoollow · via Unstop - Registration closes Thu, 10 Dec 2026 18:29:00 GMT - Online",
       "deadline": "Thu, 10 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1822588",
+      "title": "Mogoj Dholai (CP contest)",
+      "url": "https://brabble.ai/s/unstop-1822588",
+      "description": "Department of Information Technology, Jadavpur University · via Unstop - Registration closes Thu, 10 Dec 2026 18:29:00 GMT - Prize: ₹6K - In person: Kolkata",
+      "deadline": "Thu, 10 Dec 2026 18:29:00 GMT",
+      "location": "Kolkata",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1827808",
+      "title": "Utopia Stock Exchange",
+      "url": "https://brabble.ai/s/unstop-1827808",
+      "description": "ICFAI Business School (IBS), Pune · via Unstop - Registration closes Thu, 10 Dec 2026 18:29:00 GMT - Prize: ₹20K - In person: Hadapsar Pune",
+      "deadline": "Thu, 10 Dec 2026 18:29:00 GMT",
+      "location": "Hadapsar Pune",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1771511",
+      "title": "Tech Expo 2027",
+      "url": "https://brabble.ai/s/unstop-1771511",
+      "description": "Parul University (PU), Vadodara · via Unstop - Registration closes Thu, 10 Dec 2026 18:29:04 GMT - Prize: ₹2.0L - In person: Vadodara",
+      "deadline": "Thu, 10 Dec 2026 18:29:04 GMT",
+      "location": "Vadodara",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1745778",
+      "title": "The Black-Box Protocol: Stage 03 - System Convergence",
+      "url": "https://brabble.ai/s/unstop-1745778",
+      "description": "TECHhelp4U · via Unstop - Registration closes Thu, 10 Dec 2026 18:29:58 GMT - Prize: ₹2L - In person: Delhi",
+      "deadline": "Thu, 10 Dec 2026 18:29:58 GMT",
+      "location": "Delhi",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1820868",
+      "title": "Hackathon",
+      "url": "https://brabble.ai/s/unstop-1820868",
+      "description": "St. Vincent Pallotti College of Engineering and Technology (SVPCET), Nagpur · via Unstop - Registration closes Thu, 10 Dec 2026 18:30:00 GMT - Prize: ₹80K - Online",
+      "deadline": "Thu, 10 Dec 2026 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1822546",
+      "title": "Data Nilaam (ML Event)",
+      "url": "https://brabble.ai/s/unstop-1822546",
+      "description": "Department of Information Technology, Jadavpur University · via Unstop - Registration closes Thu, 10 Dec 2026 18:30:00 GMT - Prize: ₹6K - In person: Kolkata",
+      "deadline": "Thu, 10 Dec 2026 18:30:00 GMT",
+      "location": "Kolkata",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1822587",
+      "title": "Hojohborolo (Dev Event)",
+      "url": "https://brabble.ai/s/unstop-1822587",
+      "description": "Department of Information Technology, Jadavpur University · via Unstop - Registration closes Thu, 10 Dec 2026 18:30:00 GMT - Prize: ₹6K - In person: Kolkata",
+      "deadline": "Thu, 10 Dec 2026 18:30:00 GMT",
+      "location": "Kolkata",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1828497",
+      "title": "Snow Code",
+      "url": "https://brabble.ai/s/unstop-1828497",
+      "description": "STAMPERS · via Unstop - Registration closes Thu, 10 Dec 2026 18:30:00 GMT - Prize: ₹6K - Online",
+      "deadline": "Thu, 10 Dec 2026 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-31797",
+      "title": "Green Shift Hacks",
+      "url": "https://brabble.ai/s/devpost-31797",
+      "description": "HackathonForEveryone · via Devpost - Registration closes Thu, 10 Dec 2026 23:59:00 GMT - Prize: $125 - Online",
+      "deadline": "Thu, 10 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-31798",
+      "title": "Taskforge",
+      "url": "https://brabble.ai/s/devpost-31798",
+      "description": "HackathonForEveryone · via Devpost - Registration closes Thu, 10 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Thu, 10 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-31994",
+      "title": "AI OpenBuild",
+      "url": "https://brabble.ai/s/devpost-31994",
+      "description": "AI OpenBuild · via Devpost - Registration closes Thu, 10 Dec 2026 23:59:00 GMT - Prize: $150 - Online",
+      "deadline": "Thu, 10 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-32061",
+      "title": "Peninsula Innovation Hackathon",
+      "url": "https://brabble.ai/s/devpost-32061",
+      "description": "bayhacks · via Devpost - Registration closes Thu, 10 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Thu, 10 Dec 2026 23:59:00 GMT",
       "location": "Online",
       "mode": "online"
     }
