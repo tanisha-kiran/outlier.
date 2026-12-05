@@ -2,72 +2,9 @@
   "source": "Brabble.ai",
   "sourceUrl": "https://brabble.ai/hackathons",
   "feedUrl": "https://brabble.ai/rss/hackathons.xml",
-  "fetchedAt": "2026-12-04T20:48:17.703Z",
-  "feedBuiltAt": "Fri, 04 Dec 2026 20:48:17 GMT",
+  "fetchedAt": "2026-12-05T07:42:27.061Z",
+  "feedBuiltAt": "Sat, 05 Dec 2026 07:42:27 GMT",
   "events": [
-    {
-      "id": "brabble:mlh-hack-cats-cd",
-      "title": "Hack Cats",
-      "url": "https://brabble.ai/s/mlh-hack-cats-cd",
-      "description": "Major League Hacking · via Major League Hacking - Registration closes Fri, 04 Dec 2026 22:00:00 GMT - In person: Manhattan, Kansas",
-      "deadline": "Fri, 04 Dec 2026 22:00:00 GMT",
-      "location": "Manhattan, Kansas",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:devpost-31667",
-      "title": "Kiroween 2026",
-      "url": "https://brabble.ai/s/devpost-31667",
-      "description": "Kiro · via Devpost - Registration closes Fri, 04 Dec 2026 23:59:00 GMT - Prize: $100,000 - Online",
-      "deadline": "Fri, 04 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-31773",
-      "title": "LaunchPad Hacks (580k In Prizes!)",
-      "url": "https://brabble.ai/s/devpost-31773",
-      "description": "Hack4TodayOrg · via Devpost - Registration closes Fri, 04 Dec 2026 23:59:00 GMT - Prize: $300 - Online",
-      "deadline": "Fri, 04 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-32009",
-      "title": "AI for Medicine: A Global Student Hackathon on the Future of Care",
-      "url": "https://brabble.ai/s/devpost-32009",
-      "description": "Open Health AI Collective · via Devpost - Registration closes Fri, 04 Dec 2026 23:59:00 GMT - Online",
-      "deadline": "Fri, 04 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-32133",
-      "title": "Creators AI Winter Challenge",
-      "url": "https://brabble.ai/s/devpost-32133",
-      "description": "Creators AI · via Devpost - Registration closes Fri, 04 Dec 2026 23:59:00 GMT - Online",
-      "deadline": "Fri, 04 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-32134",
-      "title": "Dev Winter of Creativity",
-      "url": "https://brabble.ai/s/devpost-32134",
-      "description": "Hackspire AI · via Devpost - Registration closes Fri, 04 Dec 2026 23:59:00 GMT - Online",
-      "deadline": "Fri, 04 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-32246",
-      "title": "Fanshawe Hacks",
-      "url": "https://brabble.ai/s/devpost-32246",
-      "description": "club · via Devpost - Registration closes Fri, 04 Dec 2026 23:59:00 GMT - Online",
-      "deadline": "Fri, 04 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
     {
       "id": "brabble:unstop-1824377",
       "title": "AgentX",
@@ -904,6 +841,69 @@
       "deadline": "Sat, 12 Dec 2026 18:29:00 GMT",
       "location": "Bhubaneswar",
       "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1817824",
+      "title": "PromptWars x NEXORA",
+      "url": "https://brabble.ai/s/unstop-1817824",
+      "description": "NEXORA Navyug · via Unstop - Registration closes Sat, 12 Dec 2026 18:29:00 GMT - Prize: ₹15K - Online",
+      "deadline": "Sat, 12 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1836910",
+      "title": "Protocol-03 National Level Hackathon",
+      "url": "https://brabble.ai/s/unstop-1836910",
+      "description": "Code Variant · via Unstop - Registration closes Sat, 12 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Sat, 12 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-31297",
+      "title": "BUILD 4 ALL",
+      "url": "https://brabble.ai/s/devpost-31297",
+      "description": "CS4ALL · via Devpost - Registration closes Sat, 12 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Sat, 12 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-31767",
+      "title": "Westlake_Chaparrals_Hack",
+      "url": "https://brabble.ai/s/devpost-31767",
+      "description": "Westlake High School · via Devpost - Registration closes Sat, 12 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Sat, 12 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1826211",
+      "title": "Zenith'2k26",
+      "url": "https://brabble.ai/s/unstop-1826211",
+      "description": "MLR Institute Of Technology (MLRIT), Hyderabad · via Unstop - Registration closes Sun, 13 Dec 2026 08:00:42 GMT - Prize: ₹2L - In person: Hyderabad",
+      "deadline": "Sun, 13 Dec 2026 08:00:42 GMT",
+      "location": "Hyderabad",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1811349",
+      "title": "OpenCode 2026",
+      "url": "https://brabble.ai/s/unstop-1811349",
+      "description": "Indian Institute of Information Technology (IIIT), Allahabad · via Unstop - Registration closes Sun, 13 Dec 2026 17:30:00 GMT - Prize: ₹80K - Online",
+      "deadline": "Sun, 13 Dec 2026 17:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:internshala-14465",
+      "title": "WFEO Sustainable Transport Hackathon 2027",
+      "url": "https://brabble.ai/s/internshala-14465",
+      "description": "Listed on Internshala · via Internshala - Registration closes Sun, 13 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Sun, 13 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
     }
   ]
 }
