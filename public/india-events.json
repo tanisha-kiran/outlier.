@@ -2,36 +2,9 @@
   "source": "Brabble.ai",
   "sourceUrl": "https://brabble.ai/hackathons",
   "feedUrl": "https://brabble.ai/rss/hackathons.xml",
-  "fetchedAt": "2026-12-05T20:27:24.740Z",
-  "feedBuiltAt": "Sat, 05 Dec 2026 20:27:24 GMT",
+  "fetchedAt": "2026-12-06T07:28:02.573Z",
+  "feedBuiltAt": "Sun, 06 Dec 2026 07:28:02 GMT",
   "events": [
-    {
-      "id": "brabble:devpost-32133",
-      "title": "Creators AI Winter Challenge",
-      "url": "https://brabble.ai/s/devpost-32133",
-      "description": "Creators AI · via Devpost - Registration closes Sat, 05 Dec 2026 23:59:00 GMT - Online",
-      "deadline": "Sat, 05 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-32134",
-      "title": "Dev Winter of Creativity",
-      "url": "https://brabble.ai/s/devpost-32134",
-      "description": "Hackspire AI · via Devpost - Registration closes Sat, 05 Dec 2026 23:59:00 GMT - Online",
-      "deadline": "Sat, 05 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1812368",
-      "title": "Spectrum 1.0 – 24 Hour National Level Hackathon",
-      "url": "https://brabble.ai/s/unstop-1812368",
-      "description": "Guru Nanak Dev Engineering College Bidar · via Unstop - Registration closes Sun, 06 Dec 2026 03:32:46 GMT - Prize: ₹40K - In person: Bidar",
-      "deadline": "Sun, 06 Dec 2026 03:32:46 GMT",
-      "location": "Bidar",
-      "mode": "in_person"
-    },
     {
       "id": "brabble:unstop-1805946",
       "title": "Android Ignition",
@@ -96,10 +69,19 @@
       "mode": "in_person"
     },
     {
+      "id": "brabble:devpost-31307",
+      "title": "Hack Cats 2026",
+      "url": "https://brabble.ai/s/devpost-31307",
+      "description": "ACM · via Devpost - Registration closes Sun, 06 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Sun, 06 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
       "id": "brabble:devpost-31655",
       "title": "HackSussex GameJam 2026",
       "url": "https://brabble.ai/s/devpost-31655",
-      "description": "HackSussex · via Devpost - Registration closes Sun, 06 Dec 2026 23:59:00 GMT - In person: Brighton",
+      "description": "HackSussex · via Devpost - Registration closes Sun, 06 Dec 2026 23:59:00 GMT - Prize: £50 - In person: Brighton",
       "deadline": "Sun, 06 Dec 2026 23:59:00 GMT",
       "location": "Brighton",
       "mode": "in_person"
@@ -132,6 +114,15 @@
       "mode": "in_person"
     },
     {
+      "id": "brabble:devpost-32091",
+      "title": "Econet E-Novate Hackathon 2026",
+      "url": "https://brabble.ai/s/devpost-32091",
+      "description": "Econet Wireless Zimbabwe · via Devpost - Registration closes Sun, 06 Dec 2026 23:59:00 GMT - Prize: $45,000 - In person: Rainbow Towers, Harare",
+      "deadline": "Sun, 06 Dec 2026 23:59:00 GMT",
+      "location": "Rainbow Towers, Harare",
+      "mode": "in_person"
+    },
+    {
       "id": "brabble:devpost-32107",
       "title": "Women's Health Research Acceleration Challenge",
       "url": "https://brabble.ai/s/devpost-32107",
@@ -139,6 +130,24 @@
       "deadline": "Sun, 06 Dec 2026 23:59:00 GMT",
       "location": "Yale Labs",
       "mode": "in_person"
+    },
+    {
+      "id": "brabble:devpost-32133",
+      "title": "Creators AI Winter Challenge",
+      "url": "https://brabble.ai/s/devpost-32133",
+      "description": "Creators AI · via Devpost - Registration closes Sun, 06 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Sun, 06 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-32248",
+      "title": "Artificiathon 2026",
+      "url": "https://brabble.ai/s/devpost-32248",
+      "description": "Monta Vista · via Devpost - Registration closes Sun, 06 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Sun, 06 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
     },
     {
       "id": "brabble:devpost-32331",
@@ -184,15 +193,6 @@
       "deadline": "Mon, 07 Dec 2026 18:29:00 GMT",
       "location": "Online",
       "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1765597",
-      "title": "PromptWars Hyderabad 2026 - AI & Prompt Engineering Competition",
-      "url": "https://brabble.ai/s/unstop-1765597",
-      "description": "St. Peter's Engineering College (SPEC), Hyderabad, Telangana · via Unstop - Registration closes Mon, 07 Dec 2026 18:29:00 GMT - In person: Hyderabad",
-      "deadline": "Mon, 07 Dec 2026 18:29:00 GMT",
-      "location": "Hyderabad",
-      "mode": "in_person"
     },
     {
       "id": "brabble:unstop-1837898",
@@ -276,6 +276,15 @@
       "mode": "online"
     },
     {
+      "id": "brabble:devpost-32326",
+      "title": "Minimalist Hack",
+      "url": "https://brabble.ai/s/devpost-32326",
+      "description": "GlushkovCompany · via Devpost - Registration closes Mon, 07 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Mon, 07 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
       "id": "brabble:unstop-1818490",
       "title": "Prompt War & Syntax Squad",
       "url": "https://brabble.ai/s/unstop-1818490",
@@ -337,15 +346,6 @@
       "deadline": "Tue, 08 Dec 2026 23:59:00 GMT",
       "location": "Online",
       "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-32091",
-      "title": "Econet E-Novate Hackathon 2026",
-      "url": "https://brabble.ai/s/devpost-32091",
-      "description": "Econet Wireless Zimbabwe · via Devpost - Registration closes Tue, 08 Dec 2026 23:59:00 GMT - Prize: $45,000 - In person: Rainbow Towers, Harare",
-      "deadline": "Tue, 08 Dec 2026 23:59:00 GMT",
-      "location": "Rainbow Towers, Harare",
-      "mode": "in_person"
     },
     {
       "id": "brabble:unstop-1782995",
@@ -870,6 +870,15 @@
       "mode": "online"
     },
     {
+      "id": "brabble:unstop-1829921",
+      "title": "Dry Run: DSA Challenge",
+      "url": "https://brabble.ai/s/unstop-1829921",
+      "description": "ICFAI Business School (IBS), Hyderabad · via Unstop - Registration closes Sun, 13 Dec 2026 06:30:00 GMT - Online",
+      "deadline": "Sun, 13 Dec 2026 06:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
       "id": "brabble:unstop-1823779",
       "title": "Unscripted '26",
       "url": "https://brabble.ai/s/unstop-1823779",
@@ -893,15 +902,6 @@
       "url": "https://brabble.ai/s/unstop-1811349",
       "description": "Indian Institute of Information Technology (IIIT), Allahabad · via Unstop - Registration closes Sun, 13 Dec 2026 17:30:00 GMT - Prize: ₹80K - Online",
       "deadline": "Sun, 13 Dec 2026 17:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:internshala-14465",
-      "title": "WFEO Sustainable Transport Hackathon 2027",
-      "url": "https://brabble.ai/s/internshala-14465",
-      "description": "Listed on Internshala · via Internshala - Registration closes Sun, 13 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Sun, 13 Dec 2026 18:29:00 GMT",
       "location": "Online",
       "mode": "online"
     }
