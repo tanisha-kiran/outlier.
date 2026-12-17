@@ -2,27 +2,9 @@
   "source": "Brabble.ai",
   "sourceUrl": "https://brabble.ai/hackathons",
   "feedUrl": "https://brabble.ai/rss/hackathons.xml",
-  "fetchedAt": "2026-12-16T21:01:39.652Z",
-  "feedBuiltAt": "Wed, 16 Dec 2026 21:01:39 GMT",
+  "fetchedAt": "2026-12-17T05:49:13.002Z",
+  "feedBuiltAt": "Thu, 17 Dec 2026 05:49:12 GMT",
   "events": [
-    {
-      "id": "brabble:devpost-32339",
-      "title": "Meltdown Hacks",
-      "url": "https://brabble.ai/s/devpost-32339",
-      "description": "Markham Hackers · via Devpost - Registration closes Wed, 16 Dec 2026 23:59:00 GMT - Online",
-      "deadline": "Wed, 16 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1866404",
-      "title": "Code Craft",
-      "url": "https://brabble.ai/s/unstop-1866404",
-      "description": "Anurag University · via Unstop - Registration closes Thu, 17 Dec 2026 02:30:00 GMT - Online",
-      "deadline": "Thu, 17 Dec 2026 02:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
     {
       "id": "brabble:unstop-1845918",
       "title": "Game Jam",
@@ -74,6 +56,24 @@
       "url": "https://brabble.ai/s/unstop-1864183",
       "description": "Neta ji shuabsh university of technology · via Unstop - Registration closes Thu, 17 Dec 2026 18:30:00 GMT - Online",
       "deadline": "Thu, 17 Dec 2026 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1867890",
+      "title": "SuperKreatives Buildathon",
+      "url": "https://brabble.ai/s/unstop-1867890",
+      "description": "superkreatives · via Unstop - Registration closes Thu, 17 Dec 2026 18:30:00 GMT - Online",
+      "deadline": "Thu, 17 Dec 2026 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1786652",
+      "title": "VYTRON'26 Hackathon",
+      "url": "https://brabble.ai/s/unstop-1786652",
+      "description": "Droidecks · via Unstop - Registration closes Thu, 17 Dec 2026 18:30:05 GMT - Prize: ₹2L - Online",
+      "deadline": "Thu, 17 Dec 2026 18:30:05 GMT",
       "location": "Online",
       "mode": "online"
     },
@@ -198,7 +198,7 @@
       "id": "brabble:devpost-32057",
       "title": "Ryze Hacks 2026",
       "url": "https://brabble.ai/s/devpost-32057",
-      "description": "ryze · via Devpost - Registration closes Fri, 18 Dec 2026 23:59:00 GMT - Prize: $3,260 - Online",
+      "description": "ryze · via Devpost - Registration closes Fri, 18 Dec 2026 23:59:00 GMT - Online",
       "deadline": "Fri, 18 Dec 2026 23:59:00 GMT",
       "location": "Online",
       "mode": "online"
@@ -222,15 +222,6 @@
       "mode": "in_person"
     },
     {
-      "id": "brabble:unstop-1832324",
-      "title": "ABHINAVA - 2K26",
-      "url": "https://brabble.ai/s/unstop-1832324",
-      "description": "Vishnu Institute of Technology (VIT), Kovvada, Andhra Pradesh · via Unstop - Registration closes Sat, 19 Dec 2026 06:30:00 GMT - In person: Bhimavaram",
-      "deadline": "Sat, 19 Dec 2026 06:30:00 GMT",
-      "location": "Bhimavaram",
-      "mode": "in_person"
-    },
-    {
       "id": "brabble:devfolio-cf5fb5645ec44de88ee455be936825da",
       "title": "ETHChiangmai & Longevity Hackathon 2026",
       "url": "https://brabble.ai/s/devfolio-cf5fb5645ec44de88ee455be936825da",
@@ -250,7 +241,7 @@
     },
     {
       "id": "brabble:unstop-1866058",
-      "title": "Shaastra FedEx Hackathon 2027",
+      "title": "IITM FedEx SMART Center Hackathon",
       "url": "https://brabble.ai/s/unstop-1866058",
       "description": "Indian Institute of Technology (IIT), Madras · via Unstop - Registration closes Sat, 19 Dec 2026 18:29:00 GMT - Prize: ₹1L - In person: Chennai",
       "deadline": "Sat, 19 Dec 2026 18:29:00 GMT",
@@ -483,6 +474,15 @@
       "mode": "online"
     },
     {
+      "id": "brabble:unstop-1832324",
+      "title": "ABHINAVA - 2K26",
+      "url": "https://brabble.ai/s/unstop-1832324",
+      "description": "Vishnu Institute of Technology (VIT), Kovvada, Andhra Pradesh · via Unstop - Registration closes Sun, 20 Dec 2026 18:30:00 GMT - In person: Bhimavaram",
+      "deadline": "Sun, 20 Dec 2026 18:30:00 GMT",
+      "location": "Bhimavaram",
+      "mode": "in_person"
+    },
+    {
       "id": "brabble:unstop-1844916",
       "title": "Realms 2.0 – National XR Hackathon",
       "url": "https://brabble.ai/s/unstop-1844916",
@@ -556,7 +556,7 @@
     },
     {
       "id": "brabble:unstop-1858769",
-      "title": "VishwaNova 2.0 - National Level Project Hackathon",
+      "title": "National Level Project Hackathon",
       "url": "https://brabble.ai/s/unstop-1858769",
       "description": "MIT World Peace University, Pune, Maharashtra · via Unstop - Registration closes Mon, 21 Dec 2026 09:07:39 GMT - Prize: ₹3L - In person: Pune",
       "deadline": "Mon, 21 Dec 2026 09:07:39 GMT",
@@ -641,6 +641,15 @@
       "url": "https://brabble.ai/s/devpost-32297",
       "description": "hack55 · via Devpost - Registration closes Mon, 21 Dec 2026 23:59:00 GMT - Online",
       "deadline": "Mon, 21 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1746234",
+      "title": "Craft N Code (Tamil Nadu)",
+      "url": "https://brabble.ai/s/unstop-1746234",
+      "description": "International Institute of Information Technology (IIIT), Bhubaneswar · via Unstop - Registration closes Tue, 22 Dec 2026 07:30:11 GMT - Prize: ₹50K - Online",
+      "deadline": "Tue, 22 Dec 2026 07:30:11 GMT",
       "location": "Online",
       "mode": "online"
     },
@@ -895,15 +904,6 @@
       "deadline": "Fri, 25 Dec 2026 18:29:00 GMT",
       "location": "Online",
       "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1759192",
-      "title": "BeachHack Season 8",
-      "url": "https://brabble.ai/s/unstop-1759192",
-      "description": "Christ College of Engineering, Irinjalakuda · via Unstop - Registration closes Fri, 25 Dec 2026 18:29:00 GMT - Prize: ₹9L - In person: Thrissur",
-      "deadline": "Fri, 25 Dec 2026 18:29:00 GMT",
-      "location": "Thrissur",
-      "mode": "in_person"
     }
   ]
 }
