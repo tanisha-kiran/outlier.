@@ -2,36 +2,9 @@
   "source": "Brabble.ai",
   "sourceUrl": "https://brabble.ai/hackathons",
   "feedUrl": "https://brabble.ai/rss/hackathons.xml",
-  "fetchedAt": "2026-12-18T05:18:08.404Z",
-  "feedBuiltAt": "Fri, 18 Dec 2026 05:18:08 GMT",
+  "fetchedAt": "2026-12-18T12:41:06.838Z",
+  "feedBuiltAt": "Fri, 18 Dec 2026 12:41:06 GMT",
   "events": [
-    {
-      "id": "brabble:unstop-1842625",
-      "title": "TechFiesta'27",
-      "url": "https://brabble.ai/s/unstop-1842625",
-      "description": "Pune Institute Of Computer Technology (PICT)  Pune · via Unstop - Registration closes Fri, 18 Dec 2026 05:35:48 GMT - Prize: ₹3.5L - Online",
-      "deadline": "Fri, 18 Dec 2026 05:35:48 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1851398",
-      "title": "Klymb AI Hackathon 2026: One Hackathon, Two Ways to Build",
-      "url": "https://brabble.ai/s/unstop-1851398",
-      "description": "klymb AI · via Unstop - Registration closes Fri, 18 Dec 2026 11:30:00 GMT - Online",
-      "deadline": "Fri, 18 Dec 2026 11:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1847086",
-      "title": "Gronex Engineering Cup #2: Production Incident Debugging Contest",
-      "url": "https://brabble.ai/s/unstop-1847086",
-      "description": "Gronex · via Unstop - Registration closes Fri, 18 Dec 2026 12:30:00 GMT - Online",
-      "deadline": "Fri, 18 Dec 2026 12:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
     {
       "id": "brabble:internshala-14884",
       "title": "Synchrony InfoSec University Hackathon 2026",
@@ -58,24 +31,6 @@
       "deadline": "Fri, 18 Dec 2026 18:29:00 GMT",
       "location": "Mumbai",
       "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1847407",
-      "title": "Sherlock'D : A Detective-Themed CTF Challenge",
-      "url": "https://brabble.ai/s/unstop-1847407",
-      "description": "R.V. College of Engineering (RVCE), Bangalore · via Unstop - Registration closes Fri, 18 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Fri, 18 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1820715",
-      "title": "Tauras by Revat: Crypto Trading Hackathon | Prove Your Edge, Then Trade It Live",
-      "url": "https://brabble.ai/s/unstop-1820715",
-      "description": "Revat Crypto Fund · via Unstop - Registration closes Fri, 18 Dec 2026 18:29:36 GMT - Prize: ₹1K - Online",
-      "deadline": "Fri, 18 Dec 2026 18:29:36 GMT",
-      "location": "Online",
-      "mode": "online"
     },
     {
       "id": "brabble:unstop-1829674",
@@ -109,15 +64,6 @@
       "title": "AI Agents for Founders Challenge — HETIC 2026",
       "url": "https://brabble.ai/s/devpost-31480",
       "description": "HETIC · via Devpost - Registration closes Fri, 18 Dec 2026 23:59:00 GMT - Prize: €1,000 - Online",
-      "deadline": "Fri, 18 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-32057",
-      "title": "Ryze Hacks 2026",
-      "url": "https://brabble.ai/s/devpost-32057",
-      "description": "ryze · via Devpost - Registration closes Fri, 18 Dec 2026 23:59:00 GMT - Online",
       "deadline": "Fri, 18 Dec 2026 23:59:00 GMT",
       "location": "Online",
       "mode": "online"
@@ -184,6 +130,15 @@
       "deadline": "Sat, 19 Dec 2026 18:29:00 GMT",
       "location": "Indore",
       "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1847407",
+      "title": "Sherlock'D : A Detective-Themed CTF Challenge",
+      "url": "https://brabble.ai/s/unstop-1847407",
+      "description": "R.V. College of Engineering (RVCE), Bangalore · via Unstop - Registration closes Sat, 19 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Sat, 19 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
     },
     {
       "id": "brabble:unstop-1866058",
@@ -256,6 +211,15 @@
       "deadline": "Sat, 19 Dec 2026 19:19:00 GMT",
       "location": "Navi Mumbai",
       "mode": "in_person"
+    },
+    {
+      "id": "brabble:devpost-32057",
+      "title": "Ryze Hacks 2026",
+      "url": "https://brabble.ai/s/devpost-32057",
+      "description": "ryze · via Devpost - Registration closes Sat, 19 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Sat, 19 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
     },
     {
       "id": "brabble:devpost-32261",
@@ -407,6 +371,15 @@
       "url": "https://brabble.ai/s/unstop-1867646",
       "description": "Cosmino · via Unstop - Registration closes Sun, 20 Dec 2026 18:29:00 GMT - Online",
       "deadline": "Sun, 20 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1820715",
+      "title": "Tauras by Revat: Crypto Trading Hackathon | Prove Your Edge, Then Trade It Live",
+      "url": "https://brabble.ai/s/unstop-1820715",
+      "description": "Revat Crypto Fund · via Unstop - Registration closes Sun, 20 Dec 2026 18:29:36 GMT - Prize: ₹1K - Online",
+      "deadline": "Sun, 20 Dec 2026 18:29:36 GMT",
       "location": "Online",
       "mode": "online"
     },
@@ -904,6 +877,33 @@
       "deadline": "Fri, 25 Dec 2026 18:29:00 GMT",
       "location": "Online",
       "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1842145",
+      "title": "GRAB THE TECH X The Code Vibes Hackathon 2026–27",
+      "url": "https://brabble.ai/s/unstop-1842145",
+      "description": "GRAB THE TECH · via Unstop - Registration closes Fri, 25 Dec 2026 18:29:36 GMT - Prize: ₹1L - In person: Dehradun",
+      "deadline": "Fri, 25 Dec 2026 18:29:36 GMT",
+      "location": "Dehradun",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1859127",
+      "title": "Baloon National Hackathon 2.0",
+      "url": "https://brabble.ai/s/unstop-1859127",
+      "description": "Baloon · via Unstop - Registration closes Fri, 25 Dec 2026 18:30:00 GMT - Prize: ₹15K - Online",
+      "deadline": "Fri, 25 Dec 2026 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1826867",
+      "title": "UNIVION: CHRONOS DE NOVO",
+      "url": "https://brabble.ai/s/unstop-1826867",
+      "description": "SIEEDS · via Unstop - Registration closes Fri, 25 Dec 2026 18:30:05 GMT - In person: Delhi",
+      "deadline": "Fri, 25 Dec 2026 18:30:05 GMT",
+      "location": "Delhi",
+      "mode": "in_person"
     }
   ]
 }
