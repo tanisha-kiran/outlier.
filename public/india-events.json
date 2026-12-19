@@ -2,18 +2,9 @@
   "source": "Brabble.ai",
   "sourceUrl": "https://brabble.ai/hackathons",
   "feedUrl": "https://brabble.ai/rss/hackathons.xml",
-  "fetchedAt": "2026-12-19T05:07:48.741Z",
-  "feedBuiltAt": "Sat, 19 Dec 2026 05:07:48 GMT",
+  "fetchedAt": "2026-12-19T12:00:23.540Z",
+  "feedBuiltAt": "Sat, 19 Dec 2026 12:00:23 GMT",
   "events": [
-    {
-      "id": "brabble:unstop-1861107",
-      "title": "ShipFast",
-      "url": "https://brabble.ai/s/unstop-1861107",
-      "description": "ACM Student Chapter, XIM University · via Unstop - Registration closes Sat, 19 Dec 2026 11:00:00 GMT - Prize: ₹1K - Online",
-      "deadline": "Sat, 19 Dec 2026 11:00:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
     {
       "id": "brabble:devfolio-b922c3eda0ae46469f1d2ab7684b1810",
       "title": "Chain Forge",
@@ -130,6 +121,15 @@
       "deadline": "Sat, 19 Dec 2026 19:19:00 GMT",
       "location": "Navi Mumbai",
       "mode": "in_person"
+    },
+    {
+      "id": "brabble:devpost-32057",
+      "title": "Ryze Hacks 2026",
+      "url": "https://brabble.ai/s/devpost-32057",
+      "description": "ryze · via Devpost - Registration closes Sat, 19 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Sat, 19 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
     },
     {
       "id": "brabble:devpost-32261",
@@ -366,6 +366,24 @@
       "mode": "online"
     },
     {
+      "id": "brabble:devpost-32133",
+      "title": "Creators AI Winter Challenge",
+      "url": "https://brabble.ai/s/devpost-32133",
+      "description": "Creators AI · via Devpost - Registration closes Sun, 20 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Sun, 20 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-32134",
+      "title": "Dev Winter of Creativity",
+      "url": "https://brabble.ai/s/devpost-32134",
+      "description": "Hackspire AI · via Devpost - Registration closes Sun, 20 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Sun, 20 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
       "id": "brabble:devpost-32161",
       "title": "Hackstead: Winterfest",
       "url": "https://brabble.ai/s/devpost-32161",
@@ -405,6 +423,15 @@
       "id": "brabble:internshala-14644",
       "title": "Dark Factory Hackathon",
       "url": "https://brabble.ai/s/internshala-14644",
+      "description": "Listed on Internshala · via Internshala - Registration closes Mon, 21 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Mon, 21 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:internshala-15218",
+      "title": "MCW Hackathon 2027",
+      "url": "https://brabble.ai/s/internshala-15218",
       "description": "Listed on Internshala · via Internshala - Registration closes Mon, 21 Dec 2026 18:29:00 GMT - Online",
       "deadline": "Mon, 21 Dec 2026 18:29:00 GMT",
       "location": "Online",
@@ -717,6 +744,15 @@
       "mode": "online"
     },
     {
+      "id": "brabble:devpost-32421",
+      "title": "plus",
+      "url": "https://brabble.ai/s/devpost-32421",
+      "description": "plus mobile · via Devpost - Registration closes Thu, 24 Dec 2026 23:59:00 GMT - In person: nigeria",
+      "deadline": "Thu, 24 Dec 2026 23:59:00 GMT",
+      "location": "nigeria",
+      "mode": "in_person"
+    },
+    {
       "id": "brabble:unstop-1827866",
       "title": "CodePulse 48 - National Hackathon",
       "url": "https://brabble.ai/s/unstop-1827866",
@@ -868,42 +904,6 @@
       "deadline": "Fri, 25 Dec 2026 18:30:17 GMT",
       "location": "Surat",
       "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1870928",
-      "title": "JoyStix Winter Game Jam",
-      "url": "https://brabble.ai/s/unstop-1870928",
-      "description": "Delhi Technological University (DTU), New Delhi · via Unstop - Registration closes Fri, 25 Dec 2026 19:05:29 GMT - Prize: ₹5K - Online",
-      "deadline": "Fri, 25 Dec 2026 19:05:29 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1845013",
-      "title": "CodeOfDuty Hackathon",
-      "url": "https://brabble.ai/s/unstop-1845013",
-      "description": "WeCodeCoders · via Unstop - Registration closes Fri, 25 Dec 2026 23:00:28 GMT - Online",
-      "deadline": "Fri, 25 Dec 2026 23:00:28 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-28603",
-      "title": "MCA 2026 projects",
-      "url": "https://brabble.ai/s/devpost-28603",
-      "description": "Mizzou Computing Association · via Devpost - Registration closes Fri, 25 Dec 2026 23:59:00 GMT - Online",
-      "deadline": "Fri, 25 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-31972",
-      "title": "SLAY HACKS",
-      "url": "https://brabble.ai/s/devpost-31972",
-      "description": "cite & slayy · via Devpost - Registration closes Fri, 25 Dec 2026 23:59:00 GMT - Prize: $4,500 - Online",
-      "deadline": "Fri, 25 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
     }
   ]
 }
