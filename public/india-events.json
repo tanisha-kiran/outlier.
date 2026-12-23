@@ -2,72 +2,9 @@
   "source": "Brabble.ai",
   "sourceUrl": "https://brabble.ai/hackathons",
   "feedUrl": "https://brabble.ai/rss/hackathons.xml",
-  "fetchedAt": "2026-12-23T13:44:45.315Z",
-  "feedBuiltAt": "Wed, 23 Dec 2026 13:44:45 GMT",
+  "fetchedAt": "2026-12-23T22:54:17.696Z",
+  "feedBuiltAt": "Wed, 23 Dec 2026 22:54:17 GMT",
   "events": [
-    {
-      "id": "brabble:devfolio-cf5fb5645ec44de88ee455be936825da",
-      "title": "ETHChiangmai & Longevity Hackathon 2026",
-      "url": "https://brabble.ai/s/devfolio-cf5fb5645ec44de88ee455be936825da",
-      "description": "See listing · via Devfolio - Registration closes Wed, 23 Dec 2026 16:59:00 GMT - In person: 4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand",
-      "deadline": "Wed, 23 Dec 2026 16:59:00 GMT",
-      "location": "4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:internshala-14748",
-      "title": "TECHNIKA ’27",
-      "url": "https://brabble.ai/s/internshala-14748",
-      "description": "Listed on Internshala · via Internshala - Registration closes Wed, 23 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Wed, 23 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1874325",
-      "title": "DSA CHALLENGE 2026",
-      "url": "https://brabble.ai/s/unstop-1874325",
-      "description": "Sri Venkateswara College of Engineering · via Unstop - Registration closes Wed, 23 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Wed, 23 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1844833",
-      "title": "WCE Hackathon 2027",
-      "url": "https://brabble.ai/s/unstop-1844833",
-      "description": "Walchand College of Engineering · via Unstop - Registration closes Wed, 23 Dec 2026 18:29:49 GMT - Prize: ₹1.5L - In person: Sangli",
-      "deadline": "Wed, 23 Dec 2026 18:29:49 GMT",
-      "location": "Sangli",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1841591",
-      "title": "EchoVerse 2026",
-      "url": "https://brabble.ai/s/unstop-1841591",
-      "description": "Echo Engineers · via Unstop - Registration closes Wed, 23 Dec 2026 18:30:00 GMT - In person: Delhi",
-      "deadline": "Wed, 23 Dec 2026 18:30:00 GMT",
-      "location": "Delhi",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1854919",
-      "title": "Build With Nova 2.0",
-      "url": "https://brabble.ai/s/unstop-1854919",
-      "description": "Bridgeye · via Unstop - Registration closes Wed, 23 Dec 2026 18:30:00 GMT - Prize: ₹5K - Online",
-      "deadline": "Wed, 23 Dec 2026 18:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1786652",
-      "title": "VYTRON'26 Hackathon",
-      "url": "https://brabble.ai/s/unstop-1786652",
-      "description": "Droidecks · via Unstop - Registration closes Wed, 23 Dec 2026 18:30:05 GMT - Prize: ₹2L - Online",
-      "deadline": "Wed, 23 Dec 2026 18:30:05 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
     {
       "id": "brabble:devpost-32133",
       "title": "Creators AI Winter Challenge",
@@ -904,6 +841,69 @@
       "deadline": "Wed, 30 Dec 2026 18:29:00 GMT",
       "location": "Pune",
       "mode": "in_person"
+    },
+    {
+      "id": "brabble:devfolio-fd0e448aac74401697c00e7e41745383",
+      "title": "Winter of Code 6.0",
+      "url": "https://brabble.ai/s/devfolio-fd0e448aac74401697c00e7e41745383",
+      "description": "See listing · via Devfolio - Registration closes Wed, 30 Dec 2026 18:30:00 GMT - In person: See listing",
+      "deadline": "Wed, 30 Dec 2026 18:30:00 GMT",
+      "location": "See listing",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1746846",
+      "title": "Hacknexus",
+      "url": "https://brabble.ai/s/unstop-1746846",
+      "description": "Mastermind Research Technologies · via Unstop - Registration closes Wed, 30 Dec 2026 18:30:00 GMT - Online",
+      "deadline": "Wed, 30 Dec 2026 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1763620",
+      "title": "TCU Hack Day",
+      "url": "https://brabble.ai/s/unstop-1763620",
+      "description": "Technical Community Universe · via Unstop - Registration closes Wed, 30 Dec 2026 18:30:00 GMT - In person: Delhi",
+      "deadline": "Wed, 30 Dec 2026 18:30:00 GMT",
+      "location": "Delhi",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1809486",
+      "title": "LightHouse - Hackathon",
+      "url": "https://brabble.ai/s/unstop-1809486",
+      "description": "Chandigarh University (CU), Ajitgarh, Punjab · via Unstop - Registration closes Wed, 30 Dec 2026 18:30:00 GMT - Prize: ₹5.1L - In person: New Delhi",
+      "deadline": "Wed, 30 Dec 2026 18:30:00 GMT",
+      "location": "New Delhi",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1817499",
+      "title": "Hack Uttar Pradesh 2026",
+      "url": "https://brabble.ai/s/unstop-1817499",
+      "description": "Riwa Creatives · via Unstop - Registration closes Wed, 30 Dec 2026 18:30:00 GMT - Prize: ₹10.0Cr - In person: Kanpur",
+      "deadline": "Wed, 30 Dec 2026 18:30:00 GMT",
+      "location": "Kanpur",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1826401",
+      "title": "AI CodeStorm 2026",
+      "url": "https://brabble.ai/s/unstop-1826401",
+      "description": "Proton Solutions · via Unstop - Registration closes Wed, 30 Dec 2026 18:30:00 GMT - Prize: ₹24K - Online",
+      "deadline": "Wed, 30 Dec 2026 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1827472",
+      "title": "Finance Next Hackathon 2026",
+      "url": "https://brabble.ai/s/unstop-1827472",
+      "description": "Proton Solutions · via Unstop - Registration closes Wed, 30 Dec 2026 18:30:00 GMT - Prize: ₹24K - Online",
+      "deadline": "Wed, 30 Dec 2026 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
     }
   ]
 }
