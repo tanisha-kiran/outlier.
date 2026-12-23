@@ -2,27 +2,9 @@
   "source": "Brabble.ai",
   "sourceUrl": "https://brabble.ai/hackathons",
   "feedUrl": "https://brabble.ai/rss/hackathons.xml",
-  "fetchedAt": "2026-12-23T05:58:11.403Z",
-  "feedBuiltAt": "Wed, 23 Dec 2026 05:58:11 GMT",
+  "fetchedAt": "2026-12-23T13:44:45.315Z",
+  "feedBuiltAt": "Wed, 23 Dec 2026 13:44:45 GMT",
   "events": [
-    {
-      "id": "brabble:unstop-1839918",
-      "title": "HackTheFuture Hackathon",
-      "url": "https://brabble.ai/s/unstop-1839918",
-      "description": "BuildX · via Unstop - Registration closes Wed, 23 Dec 2026 07:30:00 GMT - Online",
-      "deadline": "Wed, 23 Dec 2026 07:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1866367",
-      "title": "INVENTRA 2026 – National Innovation Hackathon",
-      "url": "https://brabble.ai/s/unstop-1866367",
-      "description": "AltairX Tech · via Unstop - Registration closes Wed, 23 Dec 2026 12:30:00 GMT - Online",
-      "deadline": "Wed, 23 Dec 2026 12:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
     {
       "id": "brabble:devfolio-cf5fb5645ec44de88ee455be936825da",
       "title": "ETHChiangmai & Longevity Hackathon 2026",
@@ -83,6 +65,24 @@
       "url": "https://brabble.ai/s/unstop-1786652",
       "description": "Droidecks · via Unstop - Registration closes Wed, 23 Dec 2026 18:30:05 GMT - Prize: ₹2L - Online",
       "deadline": "Wed, 23 Dec 2026 18:30:05 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-32133",
+      "title": "Creators AI Winter Challenge",
+      "url": "https://brabble.ai/s/devpost-32133",
+      "description": "Creators AI · via Devpost - Registration closes Wed, 23 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Wed, 23 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-32134",
+      "title": "Dev Winter of Creativity",
+      "url": "https://brabble.ai/s/devpost-32134",
+      "description": "Hackspire AI · via Devpost - Registration closes Wed, 23 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Wed, 23 Dec 2026 23:59:00 GMT",
       "location": "Online",
       "mode": "online"
     },
@@ -175,6 +175,15 @@
       "deadline": "Thu, 24 Dec 2026 23:59:00 GMT",
       "location": "Online",
       "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-32408",
+      "title": "CodeStorm Karachi - Hack Day 2026",
+      "url": "https://brabble.ai/s/devpost-32408",
+      "description": "MLH · via Devpost - Registration closes Thu, 24 Dec 2026 23:59:00 GMT - Prize: $100 - In person: Saylani IT Training",
+      "deadline": "Thu, 24 Dec 2026 23:59:00 GMT",
+      "location": "Saylani IT Training",
+      "mode": "in_person"
     },
     {
       "id": "brabble:devpost-32421",
@@ -546,6 +555,15 @@
       "mode": "online"
     },
     {
+      "id": "brabble:devpost-32335",
+      "title": "NeuroQuest - Exploring the Science of the Mind",
+      "url": "https://brabble.ai/s/devpost-32335",
+      "description": "GlobalInnovationLeague · via Devpost - Registration closes Sat, 26 Dec 2026 23:59:00 GMT - Online",
+      "deadline": "Sat, 26 Dec 2026 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
       "id": "brabble:devpost-32337",
       "title": "GenomeX: Decoding the Blueprint of Life",
       "url": "https://brabble.ai/s/devpost-32337",
@@ -825,15 +843,6 @@
       "mode": "in_person"
     },
     {
-      "id": "brabble:devfolio-a95b624399c14eb8b4d51b2f5f716569",
-      "title": "hack-mas",
-      "url": "https://brabble.ai/s/devfolio-a95b624399c14eb8b4d51b2f5f716569",
-      "description": "See listing · via Devfolio - Registration closes Tue, 29 Dec 2026 03:30:00 GMT - Online",
-      "deadline": "Tue, 29 Dec 2026 03:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
       "id": "brabble:unstop-1862660",
       "title": "Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon",
       "url": "https://brabble.ai/s/unstop-1862660",
@@ -879,13 +888,13 @@
       "mode": "online"
     },
     {
-      "id": "brabble:devfolio-409173af22ac40d5aecb47ea06886ab3",
-      "title": "Hack Nexus 2027",
-      "url": "https://brabble.ai/s/devfolio-409173af22ac40d5aecb47ea06886ab3",
-      "description": "See listing · via Devfolio - Registration closes Wed, 30 Dec 2026 18:29:00 GMT - In person: See listing",
-      "deadline": "Wed, 30 Dec 2026 18:29:00 GMT",
-      "location": "See listing",
-      "mode": "in_person"
+      "id": "brabble:devfolio-a95b624399c14eb8b4d51b2f5f716569",
+      "title": "hack-mas",
+      "url": "https://brabble.ai/s/devfolio-a95b624399c14eb8b4d51b2f5f716569",
+      "description": "See listing · via Devfolio - Registration closes Wed, 30 Dec 2026 03:30:00 GMT - Online",
+      "deadline": "Wed, 30 Dec 2026 03:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
     },
     {
       "id": "brabble:devfolio-feaf6d51a5ba4774acf1ccaaa1d4b789",
@@ -894,15 +903,6 @@
       "description": "See listing · via Devfolio - Registration closes Wed, 30 Dec 2026 18:29:00 GMT - In person: Pune",
       "deadline": "Wed, 30 Dec 2026 18:29:00 GMT",
       "location": "Pune",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:devfolio-fd0e448aac74401697c00e7e41745383",
-      "title": "Winter of Code 6.0",
-      "url": "https://brabble.ai/s/devfolio-fd0e448aac74401697c00e7e41745383",
-      "description": "See listing · via Devfolio - Registration closes Wed, 30 Dec 2026 18:30:00 GMT - In person: See listing",
-      "deadline": "Wed, 30 Dec 2026 18:30:00 GMT",
-      "location": "See listing",
       "mode": "in_person"
     }
   ]
