@@ -2,90 +2,9 @@
   "source": "Brabble.ai",
   "sourceUrl": "https://brabble.ai/hackathons",
   "feedUrl": "https://brabble.ai/rss/hackathons.xml",
-  "fetchedAt": "2026-12-26T12:58:43.373Z",
-  "feedBuiltAt": "Sat, 26 Dec 2026 12:58:43 GMT",
+  "fetchedAt": "2026-12-26T21:47:35.589Z",
+  "feedBuiltAt": "Sat, 26 Dec 2026 21:47:35 GMT",
   "events": [
-    {
-      "id": "brabble:unstop-1834806",
-      "title": "DATAXSCAPE 2.0",
-      "url": "https://brabble.ai/s/unstop-1834806",
-      "description": "Panimalar Engineering College (PEC), Chennai · via Unstop - Registration closes Sat, 26 Dec 2026 18:27:22 GMT - In person: Thiruvallur",
-      "deadline": "Sat, 26 Dec 2026 18:27:22 GMT",
-      "location": "Thiruvallur",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1848793",
-      "title": "Dev Conquest (Hackathon) Technika'27",
-      "url": "https://brabble.ai/s/unstop-1848793",
-      "description": "Birla Institute of Technology (BIT), Mesra, Patna Campus · via Unstop - Registration closes Sat, 26 Dec 2026 18:29:00 GMT - Prize: ₹30K - In person: Patna",
-      "deadline": "Sat, 26 Dec 2026 18:29:00 GMT",
-      "location": "Patna",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1849206",
-      "title": "Road Safety Hackathon 2027",
-      "url": "https://brabble.ai/s/unstop-1849206",
-      "description": "Indian Institute of Technology (IIT), Madras · via Unstop - Registration closes Sat, 26 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Sat, 26 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1843198",
-      "title": "Scetathon 2.0",
-      "url": "https://brabble.ai/s/unstop-1843198",
-      "description": "Sarvajanik College of Engineering and Technology (SCET), Surat · via Unstop - Registration closes Sat, 26 Dec 2026 18:29:17 GMT - Prize: ₹30K - In person: Surat",
-      "deadline": "Sat, 26 Dec 2026 18:29:17 GMT",
-      "location": "Surat",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1837448",
-      "title": "Build Setu 2026: National Prototype & AI Hackathon",
-      "url": "https://brabble.ai/s/unstop-1837448",
-      "description": "Gyan Setu · via Unstop - Registration closes Sat, 26 Dec 2026 18:30:00 GMT - Prize: ₹5.6L - Online",
-      "deadline": "Sat, 26 Dec 2026 18:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1844897",
-      "title": "Codesummit 3.0 – National Level Coding Competition",
-      "url": "https://brabble.ai/s/unstop-1844897",
-      "description": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai · via Unstop - Registration closes Sat, 26 Dec 2026 18:30:00 GMT - Prize: ₹50K - In person: Navi Mumbai",
-      "deadline": "Sat, 26 Dec 2026 18:30:00 GMT",
-      "location": "Navi Mumbai",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1867330",
-      "title": "Agentic AI Hackathon",
-      "url": "https://brabble.ai/s/unstop-1867330",
-      "description": "Product Space · via Unstop - Registration closes Sat, 26 Dec 2026 18:30:00 GMT - Prize: ₹1L - Online",
-      "deadline": "Sat, 26 Dec 2026 18:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1786652",
-      "title": "VYTRON'26 Hackathon",
-      "url": "https://brabble.ai/s/unstop-1786652",
-      "description": "Droidecks · via Unstop - Registration closes Sat, 26 Dec 2026 18:30:05 GMT - Prize: ₹2L - Online",
-      "deadline": "Sat, 26 Dec 2026 18:30:05 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1880853",
-      "title": "DREAMSPARK 2026 –  Open Innovation Hackathon",
-      "url": "https://brabble.ai/s/unstop-1880853",
-      "description": "InfoTechiezz · via Unstop - Registration closes Sat, 26 Dec 2026 18:31:00 GMT - Online",
-      "deadline": "Sat, 26 Dec 2026 18:31:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
     {
       "id": "brabble:devpost-31787",
       "title": "GenHacks",
@@ -904,6 +823,87 @@
       "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
       "location": "KSR Kalvi Nagar",
       "mode": "in_person"
+    },
+    {
+      "id": "brabble:hackerearth-https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-front-end-developer-specialist/",
+      "title": "Developer Specialist (Front-End)",
+      "url": "https://brabble.ai/s/hackerearth-https%3A%2F%2Fwww.hackerearth.com%2Fchallenges%2Fhackathon%2Fgoogle-operations-center-codequest-front-end-developer-specialist%2F",
+      "description": "HackerEarth partner · via HackerEarth - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:hackerearth-https://www.hackerearth.com/challenges/hackathon/google-operations-center-codequest-full-stack-developer-specialist-2/",
+      "title": "Full Stack Developer Specialist – Applied AI and Engineering",
+      "url": "https://brabble.ai/s/hackerearth-https%3A%2F%2Fwww.hackerearth.com%2Fchallenges%2Fhackathon%2Fgoogle-operations-center-codequest-full-stack-developer-specialist-2%2F",
+      "description": "HackerEarth partner · via HackerEarth - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:internshala-14112",
+      "title": "TechFiesta &#8217;27",
+      "url": "https://brabble.ai/s/internshala-14112",
+      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:internshala-14360",
+      "title": "LEXATRON India 2027 AI Hackathon",
+      "url": "https://brabble.ai/s/internshala-14360",
+      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:internshala-14393",
+      "title": "Hartford India Talent Challenge",
+      "url": "https://brabble.ai/s/internshala-14393",
+      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:internshala-14635",
+      "title": "Interloop AI Hackathon – Edition 01",
+      "url": "https://brabble.ai/s/internshala-14635",
+      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:internshala-14696",
+      "title": "PROTOTHON 2K26 – National Level 24-Hour Hackathon",
+      "url": "https://brabble.ai/s/internshala-14696",
+      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:internshala-15222",
+      "title": "TEKZITHON 2027 – 36-Hour National Hardware Hackathon",
+      "url": "https://brabble.ai/s/internshala-15222",
+      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:internshala-15230",
+      "title": "Hack With Bangalore 5.0",
+      "url": "https://brabble.ai/s/internshala-15230",
+      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
+      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
     }
   ]
 }
