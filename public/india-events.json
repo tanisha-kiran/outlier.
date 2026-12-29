@@ -2,36 +2,9 @@
   "source": "Brabble.ai",
   "sourceUrl": "https://brabble.ai/hackathons",
   "feedUrl": "https://brabble.ai/rss/hackathons.xml",
-  "fetchedAt": "2026-12-28T22:24:51.853Z",
-  "feedBuiltAt": "Mon, 28 Dec 2026 22:24:51 GMT",
+  "fetchedAt": "2026-12-29T07:01:44.954Z",
+  "feedBuiltAt": "Tue, 29 Dec 2026 07:01:44 GMT",
   "events": [
-    {
-      "id": "brabble:devpost-32060",
-      "title": "Silicon Valley Buildathon",
-      "url": "https://brabble.ai/s/devpost-32060",
-      "description": "Silicon Hacks Team · via Devpost - Registration closes Mon, 28 Dec 2026 23:59:00 GMT - Prize: $500 - Online",
-      "deadline": "Mon, 28 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-32282",
-      "title": "UrbanForge: Engineering Tomorrow's Cities",
-      "url": "https://brabble.ai/s/devpost-32282",
-      "description": "GlobalInnovationLeague · via Devpost - Registration closes Mon, 28 Dec 2026 23:59:00 GMT - Online",
-      "deadline": "Mon, 28 Dec 2026 23:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devpost-32387",
-      "title": "Agora Edtech Sprint (HCM)",
-      "url": "https://brabble.ai/s/devpost-32387",
-      "description": "VisionTech · via Devpost - Registration closes Mon, 28 Dec 2026 23:59:00 GMT - Prize: $8,000 - In person: Vietnam",
-      "deadline": "Mon, 28 Dec 2026 23:59:00 GMT",
-      "location": "Vietnam",
-      "mode": "in_person"
-    },
     {
       "id": "brabble:unstop-1862660",
       "title": "Vibe-A-Thon 2026 | The 18-Hour AI Build-a-Thon",
@@ -58,15 +31,6 @@
       "deadline": "Tue, 29 Dec 2026 12:58:42 GMT",
       "location": "Gorakhpur",
       "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1837448",
-      "title": "Build Setu 2026: National Prototype & AI Hackathon",
-      "url": "https://brabble.ai/s/unstop-1837448",
-      "description": "Gyan Setu · via Unstop - Registration closes Tue, 29 Dec 2026 16:30:00 GMT - Prize: ₹5.6L - Online",
-      "deadline": "Tue, 29 Dec 2026 16:30:00 GMT",
-      "location": "Online",
-      "mode": "online"
     },
     {
       "id": "brabble:unstop-1845920",
@@ -119,6 +83,15 @@
       "url": "https://brabble.ai/s/unstop-1838869",
       "description": "haX baby · via Unstop - Registration closes Tue, 29 Dec 2026 18:30:00 GMT - Prize: ₹1.8L - Online",
       "deadline": "Tue, 29 Dec 2026 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1786652",
+      "title": "VYTRON'26 Hackathon",
+      "url": "https://brabble.ai/s/unstop-1786652",
+      "description": "Droidecks · via Unstop - Registration closes Tue, 29 Dec 2026 18:30:05 GMT - Prize: ₹2L - Online",
+      "deadline": "Tue, 29 Dec 2026 18:30:05 GMT",
       "location": "Online",
       "mode": "online"
     },
@@ -177,6 +150,15 @@
       "mode": "in_person"
     },
     {
+      "id": "brabble:unstop-1837448",
+      "title": "Build Setu 2026: National Prototype & AI Hackathon",
+      "url": "https://brabble.ai/s/unstop-1837448",
+      "description": "Gyan Setu · via Unstop - Registration closes Wed, 30 Dec 2026 14:30:00 GMT - Prize: ₹5.6L - Online",
+      "deadline": "Wed, 30 Dec 2026 14:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
       "id": "brabble:unstop-1857225",
       "title": "UEC BuildFest Hackathon 2027",
       "url": "https://brabble.ai/s/unstop-1857225",
@@ -193,15 +175,6 @@
       "deadline": "Wed, 30 Dec 2026 18:29:00 GMT",
       "location": "Pune",
       "mode": "in_person"
-    },
-    {
-      "id": "brabble:internshala-14841",
-      "title": "Clone Hackathon",
-      "url": "https://brabble.ai/s/internshala-14841",
-      "description": "Listed on Internshala · via Internshala - Registration closes Wed, 30 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Wed, 30 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
     },
     {
       "id": "brabble:devfolio-fd0e448aac74401697c00e7e41745383",
@@ -555,15 +528,6 @@
       "mode": "in_person"
     },
     {
-      "id": "brabble:devfolio-1c7af64a076f43d5a088b7b65ae793a3",
-      "title": "GOA BUILDATHON 27",
-      "url": "https://brabble.ai/s/devfolio-1c7af64a076f43d5a088b7b65ae793a3",
-      "description": "See listing · via Devfolio - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - In person: Goa, India",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Goa, India",
-      "mode": "in_person"
-    },
-    {
       "id": "brabble:devfolio-409173af22ac40d5aecb47ea06886ab3",
       "title": "Hack Nexus 2027",
       "url": "https://brabble.ai/s/devfolio-409173af22ac40d5aecb47ea06886ab3",
@@ -807,6 +771,15 @@
       "mode": "in_person"
     },
     {
+      "id": "brabble:unstop-1897756",
+      "title": "Espresso - 100 Day DSA Challenge",
+      "url": "https://brabble.ai/s/unstop-1897756",
+      "description": "Vellore Institute of Technology, Chennai Campus · via Unstop - Registration closes Thu, 31 Dec 2026 18:30:00 GMT - In person: Chennai",
+      "deadline": "Thu, 31 Dec 2026 18:30:00 GMT",
+      "location": "Chennai",
+      "mode": "in_person"
+    },
+    {
       "id": "brabble:devpost-31734",
       "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
       "url": "https://brabble.ai/s/devpost-31734",
@@ -902,6 +875,33 @@
       "url": "https://brabble.ai/s/internshala-15153",
       "description": "Listed on Internshala · via Internshala - Registration closes Fri, 01 Jan 2027 18:29:00 GMT - Online",
       "deadline": "Fri, 01 Jan 2027 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1874525",
+      "title": "Beyond Tomorrow Summit Chapter 2",
+      "url": "https://brabble.ai/s/unstop-1874525",
+      "description": "DataNovathon · via Unstop - Registration closes Fri, 01 Jan 2027 18:30:00 GMT - Prize: ₹2K - Online",
+      "deadline": "Fri, 01 Jan 2027 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:brb-zenprep-global-ai-marketing-challenge-2027",
+      "title": "ZENprep Global AI Marketing Challenge 2027",
+      "url": "https://brabble.ai/s/brb-zenprep-global-ai-marketing-challenge-2027",
+      "description": "ZENprep · via brabble.ai - Registration closes Sat, 02 Jan 2027 18:29:00 GMT - Prize: 1st: 1,000,000 KRW, 2nd: 500,000 KRW, 3rd: 300,000 KRW - Online",
+      "deadline": "Sat, 02 Jan 2027 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:internshala-14348",
+      "title": "YAI Singapore Youth AI Hackathon 2026–27",
+      "url": "https://brabble.ai/s/internshala-14348",
+      "description": "Listed on Internshala · via Internshala - Registration closes Sat, 02 Jan 2027 18:29:00 GMT - Online",
+      "deadline": "Sat, 02 Jan 2027 18:29:00 GMT",
       "location": "Online",
       "mode": "online"
     }
