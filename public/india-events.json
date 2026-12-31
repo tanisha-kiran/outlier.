@@ -2,288 +2,9 @@
   "source": "Brabble.ai",
   "sourceUrl": "https://brabble.ai/hackathons",
   "feedUrl": "https://brabble.ai/rss/hackathons.xml",
-  "fetchedAt": "2026-12-31T14:38:25.516Z",
-  "feedBuiltAt": "Thu, 31 Dec 2026 14:38:25 GMT",
+  "fetchedAt": "2026-12-31T23:34:24.500Z",
+  "feedBuiltAt": "Thu, 31 Dec 2026 23:34:24 GMT",
   "events": [
-    {
-      "id": "brabble:unstop-1878816",
-      "title": "Brand Rebrand 2026",
-      "url": "https://brabble.ai/s/unstop-1878816",
-      "description": "Indian Institute of Information Technology (IIIT), Allahabad · via Unstop - Registration closes Thu, 31 Dec 2026 16:59:00 GMT - Prize: ₹5K - Online",
-      "deadline": "Thu, 31 Dec 2026 16:59:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1746234",
-      "title": "Craft N Code (Tamil Nadu)",
-      "url": "https://brabble.ai/s/unstop-1746234",
-      "description": "International Institute of Information Technology (IIIT), Bhubaneswar · via Unstop - Registration closes Thu, 31 Dec 2026 17:09:27 GMT - Prize: ₹50K - Online",
-      "deadline": "Thu, 31 Dec 2026 17:09:27 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:devfolio-f0f28765a7474538b34069fe39ee811b",
-      "title": "HorizonFest 2027",
-      "url": "https://brabble.ai/s/devfolio-f0f28765a7474538b34069fe39ee811b",
-      "description": "See listing · via Devfolio - Registration closes Thu, 31 Dec 2026 17:15:00 GMT - In person: Biratnagar",
-      "deadline": "Thu, 31 Dec 2026 17:15:00 GMT",
-      "location": "Biratnagar",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:devfolio-16159aa9a84d4cddb42554fe5e48fa5a",
-      "title": "Techacks 5.0",
-      "url": "https://brabble.ai/s/devfolio-16159aa9a84d4cddb42554fe5e48fa5a",
-      "description": "See listing · via Devfolio - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - In person: Rajpura",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Rajpura",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:devfolio-1c7af64a076f43d5a088b7b65ae793a3",
-      "title": "GOA BUILDATHON 27",
-      "url": "https://brabble.ai/s/devfolio-1c7af64a076f43d5a088b7b65ae793a3",
-      "description": "See listing · via Devfolio - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - In person: Goa, India",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Goa, India",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:devfolio-409173af22ac40d5aecb47ea06886ab3",
-      "title": "Hack Nexus 2027",
-      "url": "https://brabble.ai/s/devfolio-409173af22ac40d5aecb47ea06886ab3",
-      "description": "See listing · via Devfolio - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - In person: See listing",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "See listing",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:hackerearth-1d4d839639a0",
-      "title": "Developer Specialist (Front-End)",
-      "url": "https://brabble.ai/s/hackerearth-1d4d839639a0",
-      "description": "HackerEarth partner · via HackerEarth - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:hackerearth-8c445d25f9c3",
-      "title": "Full Stack Developer Specialist – Applied AI and Engineering",
-      "url": "https://brabble.ai/s/hackerearth-8c445d25f9c3",
-      "description": "HackerEarth partner · via HackerEarth - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:internshala-14112",
-      "title": "TechFiesta &#8217;27",
-      "url": "https://brabble.ai/s/internshala-14112",
-      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:internshala-14360",
-      "title": "LEXATRON India 2027 AI Hackathon",
-      "url": "https://brabble.ai/s/internshala-14360",
-      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:internshala-14393",
-      "title": "Hartford India Talent Challenge",
-      "url": "https://brabble.ai/s/internshala-14393",
-      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:internshala-14635",
-      "title": "Interloop AI Hackathon – Edition 01",
-      "url": "https://brabble.ai/s/internshala-14635",
-      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:internshala-14696",
-      "title": "PROTOTHON 2K26 – National Level 24-Hour Hackathon",
-      "url": "https://brabble.ai/s/internshala-14696",
-      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:internshala-15222",
-      "title": "TEKZITHON 2027 – 36-Hour National Hardware Hackathon",
-      "url": "https://brabble.ai/s/internshala-15222",
-      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:internshala-15230",
-      "title": "Hack With Bangalore 5.0",
-      "url": "https://brabble.ai/s/internshala-15230",
-      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:internshala-15345",
-      "title": "JITHON 2027 – National Hackathon",
-      "url": "https://brabble.ai/s/internshala-15345",
-      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:internshala-15369",
-      "title": "India AI Fest 2027 – National AI Hackathon AI Robothon",
-      "url": "https://brabble.ai/s/internshala-15369",
-      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1761846",
-      "title": "Rabinjathon: Prime 1",
-      "url": "https://brabble.ai/s/unstop-1761846",
-      "description": "Rabinja Squad · via Unstop - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Prize: ₹10K - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1830666",
-      "title": "VishwaNova - National Level Project Hackathon",
-      "url": "https://brabble.ai/s/unstop-1830666",
-      "description": "MIT World Peace University, Pune, Maharashtra · via Unstop - Registration closes Thu, 31 Dec 2026 18:29:00 GMT - Prize: ₹3L - In person: Pune",
-      "deadline": "Thu, 31 Dec 2026 18:29:00 GMT",
-      "location": "Pune",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1897608",
-      "title": "Punehacks",
-      "url": "https://brabble.ai/s/unstop-1897608",
-      "description": "Dr D Y Patil Technical Campus · via Unstop - Registration closes Thu, 31 Dec 2026 18:29:14 GMT - In person: Talegaon Dabhade",
-      "deadline": "Thu, 31 Dec 2026 18:29:14 GMT",
-      "location": "Talegaon Dabhade",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1831381",
-      "title": "Craft N Code (Andhra Pradesh)",
-      "url": "https://brabble.ai/s/unstop-1831381",
-      "description": "International Institute of Information Technology (IIIT), Bhubaneswar · via Unstop - Registration closes Thu, 31 Dec 2026 18:29:17 GMT - Prize: ₹50K - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:17 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1831390",
-      "title": "Craft N Code (Jharkhand)",
-      "url": "https://brabble.ai/s/unstop-1831390",
-      "description": "International Institute of Information Technology (IIIT), Bhubaneswar · via Unstop - Registration closes Thu, 31 Dec 2026 18:29:17 GMT - Prize: ₹50K - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:17 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1831393",
-      "title": "Craft N Code (Bihar)",
-      "url": "https://brabble.ai/s/unstop-1831393",
-      "description": "International Institute of Information Technology (IIIT), Bhubaneswar · via Unstop - Registration closes Thu, 31 Dec 2026 18:29:17 GMT - Prize: ₹50K - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:17 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1889920",
-      "title": "Craft N Code Gujarat",
-      "url": "https://brabble.ai/s/unstop-1889920",
-      "description": "International Institute of Information Technology (IIIT), Bhubaneswar · via Unstop - Registration closes Thu, 31 Dec 2026 18:29:17 GMT - Prize: ₹50K - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:17 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1861730",
-      "title": "Innov-AI-thon",
-      "url": "https://brabble.ai/s/unstop-1861730",
-      "description": "Indian Institute of Technology (IIT), Hyderabad · via Unstop - Registration closes Thu, 31 Dec 2026 18:29:19 GMT - Prize: ₹50K - In person: Sangareddi",
-      "deadline": "Thu, 31 Dec 2026 18:29:19 GMT",
-      "location": "Sangareddi",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1858769",
-      "title": "VishwaNova - National Level Project Hackathon 2027",
-      "url": "https://brabble.ai/s/unstop-1858769",
-      "description": "MIT World Peace University, Pune, Maharashtra · via Unstop - Registration closes Thu, 31 Dec 2026 18:29:30 GMT - Prize: ₹3L - In person: Pune",
-      "deadline": "Thu, 31 Dec 2026 18:29:30 GMT",
-      "location": "Pune",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1794479",
-      "title": "Inceptrix 3.0",
-      "url": "https://brabble.ai/s/unstop-1794479",
-      "description": "Faculty of Engineering and Technology, Jain Deemed to be University · via Unstop - Registration closes Thu, 31 Dec 2026 18:29:47 GMT - Prize: ₹2.5L - In person: Bangalore",
-      "deadline": "Thu, 31 Dec 2026 18:29:47 GMT",
-      "location": "Bangalore",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1845918",
-      "title": "Game Jam",
-      "url": "https://brabble.ai/s/unstop-1845918",
-      "description": "Indian Institute of Technology (IIT), Hyderabad · via Unstop - Registration closes Thu, 31 Dec 2026 18:29:48 GMT - Prize: ₹20K - Online",
-      "deadline": "Thu, 31 Dec 2026 18:29:48 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
-    {
-      "id": "brabble:unstop-1880095",
-      "title": "Neural Vault: The Black-Box ML Challenge | Neural Nexus'27",
-      "url": "https://brabble.ai/s/unstop-1880095",
-      "description": "D.Y. Patil Ramrao Adik Institute of Technology (RAIT), Navi Mumbai · via Unstop - Registration closes Thu, 31 Dec 2026 18:30:00 GMT - Prize: ₹15K - In person: Navi Mumbai",
-      "deadline": "Thu, 31 Dec 2026 18:30:00 GMT",
-      "location": "Navi Mumbai",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1897756",
-      "title": "Espresso - 100 Day DSA Challenge",
-      "url": "https://brabble.ai/s/unstop-1897756",
-      "description": "Vellore Institute of Technology, Chennai Campus · via Unstop - Registration closes Thu, 31 Dec 2026 18:30:00 GMT - In person: Chennai",
-      "deadline": "Thu, 31 Dec 2026 18:30:00 GMT",
-      "location": "Chennai",
-      "mode": "in_person"
-    },
-    {
-      "id": "brabble:unstop-1786652",
-      "title": "VYTRON'26 Hackathon",
-      "url": "https://brabble.ai/s/unstop-1786652",
-      "description": "Droidecks · via Unstop - Registration closes Thu, 31 Dec 2026 18:30:05 GMT - Prize: ₹2L - Online",
-      "deadline": "Thu, 31 Dec 2026 18:30:05 GMT",
-      "location": "Online",
-      "mode": "online"
-    },
     {
       "id": "brabble:devpost-31734",
       "title": "305 CodeFest Edition December 2026 — 305Hackathons.vercel.app",
@@ -903,6 +624,285 @@
       "description": "Sathyabama Institute of Science and Technology, Chennai, Tamil Nadu · via Unstop - Registration closes Tue, 05 Jan 2027 17:30:00 GMT - In person: Gandhi Nagar",
       "deadline": "Tue, 05 Jan 2027 17:30:00 GMT",
       "location": "Gandhi Nagar",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1821912",
+      "title": "Claude Build Challenge 2026",
+      "url": "https://brabble.ai/s/unstop-1821912",
+      "description": "SAGE University Bhopal · via Unstop - Registration closes Tue, 05 Jan 2027 18:01:11 GMT - Online",
+      "deadline": "Tue, 05 Jan 2027 18:01:11 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1820870",
+      "title": "AWS Winter League 2026",
+      "url": "https://brabble.ai/s/unstop-1820870",
+      "description": "Rajiv Gandhi University of Knowledge Technologies (RGUKT), Nuzvid · via Unstop - Registration closes Tue, 05 Jan 2027 18:01:14 GMT - Online",
+      "deadline": "Tue, 05 Jan 2027 18:01:14 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1870928",
+      "title": "JoyStix DTU Winter 2026 Game Jam",
+      "url": "https://brabble.ai/s/unstop-1870928",
+      "description": "Delhi Technological University (DTU), New Delhi · via Unstop - Registration closes Tue, 05 Jan 2027 18:05:29 GMT - Prize: ₹5K - Online",
+      "deadline": "Tue, 05 Jan 2027 18:05:29 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devfolio-4a726052359d4ba8af95d60e9dc253cf",
+      "title": "Makeathon 9.0",
+      "url": "https://brabble.ai/s/devfolio-4a726052359d4ba8af95d60e9dc253cf",
+      "description": "See listing · via Devfolio - Registration closes Tue, 05 Jan 2027 18:29:00 GMT - In person: Patiala",
+      "deadline": "Tue, 05 Jan 2027 18:29:00 GMT",
+      "location": "Patiala",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:internshala-13888",
+      "title": "AFTERHOURS.exe 2027",
+      "url": "https://brabble.ai/s/internshala-13888",
+      "description": "Listed on Internshala · via Internshala - Registration closes Tue, 05 Jan 2027 18:29:00 GMT - Online",
+      "deadline": "Tue, 05 Jan 2027 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1862790",
+      "title": "DragonX Global Silicon Challenge 2027 – International Chip Design Hackathon",
+      "url": "https://brabble.ai/s/unstop-1862790",
+      "description": "DragonX Systems · via Unstop - Registration closes Tue, 05 Jan 2027 18:29:00 GMT - Prize: ₹1L - Online",
+      "deadline": "Tue, 05 Jan 2027 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1865347",
+      "title": "Showdownn",
+      "url": "https://brabble.ai/s/unstop-1865347",
+      "description": "National Institute of Technology (NIT), Durgapur · via Unstop - Registration closes Tue, 05 Jan 2027 18:29:00 GMT - Prize: ₹20K - In person: Durgapur",
+      "deadline": "Tue, 05 Jan 2027 18:29:00 GMT",
+      "location": "Durgapur",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1848744",
+      "title": "Code Kombat",
+      "url": "https://brabble.ai/s/unstop-1848744",
+      "description": "International Institute of Information Technology (IIIT), Bhubaneswar · via Unstop - Registration closes Tue, 05 Jan 2027 18:29:17 GMT - Prize: ₹30K - Online",
+      "deadline": "Tue, 05 Jan 2027 18:29:17 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1874821",
+      "title": "Coderrr Hackathon 001 — ₹30,000 Cash Prize Pool",
+      "url": "https://brabble.ai/s/unstop-1874821",
+      "description": "Vishwakarma Institute Of Information Technology (VIIT), Pune, Maharashtra · via Unstop - Registration closes Tue, 05 Jan 2027 18:30:00 GMT - Prize: ₹30K - Online",
+      "deadline": "Tue, 05 Jan 2027 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1879273",
+      "title": "OpenGrid 1.0",
+      "url": "https://brabble.ai/s/unstop-1879273",
+      "description": "HackHire · via Unstop - Registration closes Tue, 05 Jan 2027 18:30:00 GMT - Online",
+      "deadline": "Tue, 05 Jan 2027 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1883068",
+      "title": "INVERTIX'27",
+      "url": "https://brabble.ai/s/unstop-1883068",
+      "description": "Jeppiaar Engineering College (JEC), Chennai · via Unstop - Registration closes Tue, 05 Jan 2027 18:30:00 GMT - Online",
+      "deadline": "Tue, 05 Jan 2027 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:devpost-32430",
+      "title": "AQX Sports Analytics Data Bowl 5.0",
+      "url": "https://brabble.ai/s/devpost-32430",
+      "description": "Devpost · via Devpost - Registration closes Tue, 05 Jan 2027 23:59:00 GMT - Online",
+      "deadline": "Tue, 05 Jan 2027 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1866770",
+      "title": "BUILD&BREAK || E-Summit '27",
+      "url": "https://brabble.ai/s/unstop-1866770",
+      "description": "Indian Institute of Technology Roorkee · via Unstop - Registration closes Wed, 06 Jan 2027 06:30:00 GMT - Prize: ₹80K - In person: Roorkee",
+      "deadline": "Wed, 06 Jan 2027 06:30:00 GMT",
+      "location": "Roorkee",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1894842",
+      "title": "MechNova: New Year Edition",
+      "url": "https://brabble.ai/s/unstop-1894842",
+      "description": "Vellore Institute of Technology (VIT), Chennai · via Unstop - Registration closes Wed, 06 Jan 2027 06:30:00 GMT - In person: Chennai",
+      "deadline": "Wed, 06 Jan 2027 06:30:00 GMT",
+      "location": "Chennai",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:internshala-13926",
+      "title": "Google Physical Engineering AI Agent Hackathon",
+      "url": "https://brabble.ai/s/internshala-13926",
+      "description": "Listed on Internshala · via Internshala - Registration closes Wed, 06 Jan 2027 18:29:00 GMT - Online",
+      "deadline": "Wed, 06 Jan 2027 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:internshala-14401",
+      "title": "AICD Global Hackathon 2027 – App + Agent",
+      "url": "https://brabble.ai/s/internshala-14401",
+      "description": "Listed on Internshala · via Internshala - Registration closes Wed, 06 Jan 2027 18:29:00 GMT - Online",
+      "deadline": "Wed, 06 Jan 2027 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1863289",
+      "title": "HACKnSKY 2027",
+      "url": "https://brabble.ai/s/unstop-1863289",
+      "description": "Christ College of Engineering, Irinjalakuda · via Unstop - Registration closes Wed, 06 Jan 2027 18:29:00 GMT - Prize: ₹50K - In person: Thrissur",
+      "deadline": "Wed, 06 Jan 2027 18:29:00 GMT",
+      "location": "Thrissur",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1882169",
+      "title": "Agentic AI Hackathon | Ignisia '27 : MIT-WPU International Tech Fest",
+      "url": "https://brabble.ai/s/unstop-1882169",
+      "description": "MIT World Peace University, Pune, Maharashtra · via Unstop - Registration closes Wed, 06 Jan 2027 18:29:00 GMT - In person: Pune",
+      "deadline": "Wed, 06 Jan 2027 18:29:00 GMT",
+      "location": "Pune",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1850452",
+      "title": "30-Day AI Agent Challenge – Build a Working AI Agent, Get It Verified | OfEd Professionals",
+      "url": "https://brabble.ai/s/unstop-1850452",
+      "description": "OfPeople Foundation · via Unstop - Registration closes Wed, 06 Jan 2027 18:30:00 GMT - Online",
+      "deadline": "Wed, 06 Jan 2027 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1850966",
+      "title": "JustCodeIt Hackathon",
+      "url": "https://brabble.ai/s/unstop-1850966",
+      "description": "JustCode · via Unstop - Registration closes Wed, 06 Jan 2027 18:30:00 GMT - Online",
+      "deadline": "Wed, 06 Jan 2027 18:30:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1906593",
+      "title": "Project Expo",
+      "url": "https://brabble.ai/s/unstop-1906593",
+      "description": "Career Point (CP) University, Kota · via Unstop - Registration closes Wed, 06 Jan 2027 18:30:00 GMT - In person: Kota",
+      "deadline": "Wed, 06 Jan 2027 18:30:00 GMT",
+      "location": "Kota",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1906626",
+      "title": "Robotic Innovation Challenge",
+      "url": "https://brabble.ai/s/unstop-1906626",
+      "description": "Career Point (CP) University, Kota · via Unstop - Registration closes Wed, 06 Jan 2027 18:30:00 GMT - In person: Kota",
+      "deadline": "Wed, 06 Jan 2027 18:30:00 GMT",
+      "location": "Kota",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1851375",
+      "title": "HACKMoR 2027",
+      "url": "https://brabble.ai/s/unstop-1851375",
+      "description": "Manav Rachna University (MRU), Faridabad · via Unstop - Registration closes Wed, 06 Jan 2027 18:30:16 GMT - Prize: ₹45K - In person: Faridabad",
+      "deadline": "Wed, 06 Jan 2027 18:30:16 GMT",
+      "location": "Faridabad",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:devpost-32062",
+      "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
+      "url": "https://brabble.ai/s/devpost-32062",
+      "description": "CodeTheCure · via Devpost - Registration closes Wed, 06 Jan 2027 23:59:00 GMT - Online",
+      "deadline": "Wed, 06 Jan 2027 23:59:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1882204",
+      "title": "VERTEX INNOVATE 2027",
+      "url": "https://brabble.ai/s/unstop-1882204",
+      "description": "JM VERTEX TECHNOLOGIES PVT LTD · via Unstop - Registration closes Thu, 07 Jan 2027 12:30:00 GMT - In person: Coimbatore",
+      "deadline": "Thu, 07 Jan 2027 12:30:00 GMT",
+      "location": "Coimbatore",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:internshala-15493",
+      "title": "ASTRANOVA 2K27 – National-Level Technical Symposium",
+      "url": "https://brabble.ai/s/internshala-15493",
+      "description": "Listed on Internshala · via Internshala - Registration closes Thu, 07 Jan 2027 18:29:00 GMT - Online",
+      "deadline": "Thu, 07 Jan 2027 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1792152",
+      "title": "Agri-Tech Hackathon 2027: 24 Hours to Hack the Harvest",
+      "url": "https://brabble.ai/s/unstop-1792152",
+      "description": "K. J. Somaiya College of Engineering (KJSCE), Vidyavihar · via Unstop - Registration closes Thu, 07 Jan 2027 18:29:00 GMT - Prize: ₹3.5L - In person: Mumbai",
+      "deadline": "Thu, 07 Jan 2027 18:29:00 GMT",
+      "location": "Mumbai",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1829531",
+      "title": "Kalpa 2026: Deep Tech Hackathon",
+      "url": "https://brabble.ai/s/unstop-1829531",
+      "description": "Kairos Creative · via Unstop - Registration closes Thu, 07 Jan 2027 18:29:00 GMT - Prize: ₹4.5L - Online",
+      "deadline": "Thu, 07 Jan 2027 18:29:00 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1852166",
+      "title": "MLCodefest Hackathon",
+      "url": "https://brabble.ai/s/unstop-1852166",
+      "description": "Indian Institute of Technology (IIT), Jodhpur · via Unstop - Registration closes Thu, 07 Jan 2027 18:29:00 GMT - Prize: ₹15K - In person: Jodhpur",
+      "deadline": "Thu, 07 Jan 2027 18:29:00 GMT",
+      "location": "Jodhpur",
+      "mode": "in_person"
+    },
+    {
+      "id": "brabble:unstop-1888373",
+      "title": "0xTi 2.0",
+      "url": "https://brabble.ai/s/unstop-1888373",
+      "description": "Rajalakshmi Engineering College (REC), Chennai · via Unstop - Registration closes Thu, 07 Jan 2027 18:29:53 GMT - Prize: ₹3L - Online",
+      "deadline": "Thu, 07 Jan 2027 18:29:53 GMT",
+      "location": "Online",
+      "mode": "online"
+    },
+    {
+      "id": "brabble:unstop-1865987",
+      "title": "GIT.COMMIT.PUSH HACKATHON",
+      "url": "https://brabble.ai/s/unstop-1865987",
+      "description": "Swiftscale Software  · via Unstop - Registration closes Thu, 07 Jan 2027 18:30:00 GMT - Prize: ₹1L - In person: Pune",
+      "deadline": "Thu, 07 Jan 2027 18:30:00 GMT",
+      "location": "Pune",
       "mode": "in_person"
     }
   ]
